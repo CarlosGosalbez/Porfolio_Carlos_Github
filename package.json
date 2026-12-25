@@ -10,7 +10,7 @@
     "test": "node --test scripts/check.test.mjs",
     "assets": "node scripts/generate-og.mjs",
     "preview": "vite preview",
-    "contacts": "wrangler d1 execute carlos-portfolio-contacts --remote --command \"SELECT created_at, payload_json FROM contact_submissions ORDER BY created_at DESC LIMIT 20\"",
+    "contacts": "wrangler d1 execute carlos-portfolio-contacts-eu --remote --command \"SELECT created_at, payload_json FROM contact_submissions ORDER BY created_at DESC LIMIT 20\"",
     "deploy": "npm test && npm run build && wrangler deploy",
     "deploy:gateway": "wrangler pages deploy gateway --project-name carlosgosalbez --branch main",
     "publish:pages": "npm test && npm run build:pages && node scripts/publish-pages.mjs",
